@@ -12,9 +12,17 @@
 - Busco oportunidades de prácticas y proyectos para seguir creciendo.
 - Interesada en inteligencia aritficial y en como aplicarla al desarrollo de software
 ### 🛠️ Tecnologías
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,css,js,python,mysql,opencv,tensorflow&theme=light" />
-</p>
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=light" />
+
+**Backend y bases de datos**
+
+<img src="https://skillicons.dev/icons?i=java,mysql&theme=light" />
+
+**Inteligencia artificial y análisis de datos**
+
+<img src="https://skillicons.dev/icons?i=python,opencv,tensorflow&theme=light" />
 
 ### 📫 Contacto
 [<img src="https://skillicons.dev/icons?i=instagram" />](https://instagram.com/joa.flrs) @joa.flrs
