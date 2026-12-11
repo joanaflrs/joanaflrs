@@ -1,28 +1,44 @@
-![Banner](banner.png)
+<p align="center">
+  <img src="https://github.com/TU_USUARIO.png" width="150" alt="Joana Flores Patricio">
+</p>
 
-<h1 align="center">Hola, soy Joana Flores Patricio 👩‍💻</h1>
-<p align="center"><b>Desarrolladora Full Stack | Java · MySQL · Bases de datos</b></p>
+<h1 align="center">Hi, I'm Joana Flores Patricio 👩‍💻</h1>
+<p align="center"><strong>Software Developer | Exploring AI & Data</strong></p>
+<p align="center">Building software, exploring AI, and learning by creating.</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/TU_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://tiktok.com/@TU_TIKTOK"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
+</p>
 
 ---
 
-### 👩‍💻 Sobre mí
-- Desarrolladora de software enfocada en **Full Stack**, con interés en la **inteligencia artificial**.
-- Experiencia con **Java**, **CSS**, **JavaScript** y bases de datos con **MySQL**.
-- Proyectos de **visión por computadora** con OpenCV para detección de objetos, y formación en **Machine Learning** con Python (Pandas, TensorFlow, Keras, Jupyter).
-- Busco oportunidades de prácticas y proyectos para seguir creciendo.
-- Interesada en inteligencia aritficial y en como aplicarla al desarrollo de software
-### 🛠️ Tecnologías
-**Frontend**
+## 👩‍💻 About Me
 
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=light" />
+I'm a Computer Systems Engineering student who loves building software and exploring new technologies.
 
-**Backend y bases de datos**
+- 💻 Focused on backend development with **Java** and **MySQL**
+- 🧠 Learning Machine Learning, Computer Vision, and Data Science with **Python**
+- 🔍 Interested in using AI to solve real-world problems
+- 🌱 Always learning and sharing what I build
 
-<img src="https://skillicons.dev/icons?i=java,mysql&theme=light" />
+## 🛠️ Technologies & Tools
 
-**Inteligencia artificial y análisis de datos**
+**Frontend**  
+<img src="https://skillicons.dev/icons?i=html,css,js" />
 
-<img src="https://skillicons.dev/icons?i=python,opencv,tensorflow&theme=light" />
+**Backend & Databases**  
+<img src="https://skillicons.dev/icons?i=java,mysql" />
+
+**AI & Data Science**  
+<img src="https://skillicons.dev/icons?i=python,opencv,tensorflow" />
+
+**Tools**  
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+
+---
+
+<p align="center">⭐ Check out my pinned repositories below!</p>
 
 ### 📫 Contacto
 [<img src="https://skillicons.dev/icons?i=linkedin" width="24"/>](https://www.linkedin.com/in/joana-flores-patricio-597022452)
