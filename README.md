@@ -2,7 +2,7 @@
   <img src="https://github.com/joanaflrs/joanaflrs/blob/main/mifoto.png" width="150" alt="Joana Flores Patricio">
 </p>
 
-<h1 align="center">Hi, I'm Joana Flores Patricio 👩‍💻</h1>
+<h1 align="center">Hi, I'm Joana Flores Patricio </h1>
 <p align="center"><strong>Software Developer | Exploring AI & Data</strong></p>
 <p align="center">Building software, exploring AI, and learning by creating.</p>
 
