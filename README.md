@@ -25,5 +25,5 @@
 <img src="https://skillicons.dev/icons?i=python,opencv,tensorflow&theme=light" />
 
 ### 📫 Contacto
-[<img src="https://skillicons.dev/icons?i=linkedin" />](https://www.linkedin.com/in/joana-flores-patricio-597022452)
-[<img src="https://skillicons.dev/icons?i=gmail" />](mailto:joanaflrsp@mail.com) joanaflrsp@gmail.com.
+[<img src="https://skillicons.dev/icons?i=linkedin" width="24"/>](https://www.linkedin.com/in/joana-flores-patricio-597022452)
+[<img src="https://skillicons.dev/icons?i=gmail" width="24" />](mailto:joanaflrsp@mail.com) joanaflrsp@gmail.com.
