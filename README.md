@@ -1,18 +1,19 @@
 ![Banner](banner.png)
 
 <h1 align="center">Hola, soy Joana Flores Patricio 👩‍💻</h1>
-<p align="center"><b>Desarrolladora Full Stack en formación | Java · MySQL · Bases de datos</b></p>
+<p align="center"><b>Desarrolladora Full Stack | Java · MySQL · Bases de datos</b></p>
 
 ---
 
 ### 👩‍💻 Sobre mí
-- Estudiante de desarrollo de software enfocada en **desarrollo Full Stack**.
-- Manejo **Java** y bases de datos con **MySQL**.
+- Desarrolladora de software enfocada en **Full Stack**, con interés en la **inteligencia artificial**.
+- Experiencia con **Java**, **C**, **JavaScript** y bases de datos con **MySQL**.
+- Proyectos de **visión por computadora** con OpenCV para detección de objetos, y formación en **Machine Learning** con Python (Pandas, TensorFlow, Keras, Jupyter).
 - Busco oportunidades de prácticas y proyectos para seguir creciendo.
-
+- Interesada en inteligencia aritficial y en como aplicarla al desarrollo de software
 ### 🛠️ Tecnologías
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,mysql&theme=light" />
+  <img src="https://skillicons.dev/icons?i=java,c,js,python,mysql,opencv,tensorflow&theme=light" />
 </p>
 
 ### 📫 Contacto
