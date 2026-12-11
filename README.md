@@ -25,4 +25,4 @@
 <img src="https://skillicons.dev/icons?i=python,opencv,tensorflow&theme=light" />
 
 ### 📫 Contacto
-[<img src="https://skillicons.dev/icons?i=instagram" />](https://instagram.com/joa.flrs) @joa.flrs
+[<img src="https://skillicons.dev/icons?i=linkedin" />](https://www.linkedin.com/in/joana-flores-patricio-597022452)
