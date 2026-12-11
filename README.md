@@ -1,6 +1,6 @@
 ![Banner](banner.png)
 
-<h1 align="center">Hola, soy Joana Flores Patricio 💜</h1>
+<h1 align="center">Hola, soy Joana Flores Patricio 👩‍💻</h1>
 <p align="center"><b>Desarrolladora Full Stack en formación | Java · MySQL · Bases de datos</b></p>
 
 ---
@@ -16,4 +16,4 @@
 </p>
 
 ### 📫 Contacto
-[[<img src="https://skillicons.dev/icons?i=instagram" />](https://instagram.com/joa.flrs) @joa.flrs](https://img.shields.io/badge/@joa.flrs-B026FF?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/joa.flrs)
+[<img src="https://skillicons.dev/icons?i=instagram" />](https://instagram.com/joa.flrs) @joa.flrs
