@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="[https://github.com/joanaflrs/joanaflrs/fotoGithub.jpg]" width="150" alt="Joana Flores Patricio">
+  <img src="https://github.com/joanaflrs/joanaflrs/fotoGithub.jpg" width="150" alt="Joana Flores Patricio">
 </p>
 
 <h1 align="center">Hi, I'm Joana Flores Patricio 👩‍💻</h1>
