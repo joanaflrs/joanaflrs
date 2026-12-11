@@ -7,13 +7,13 @@
 
 ### 👩‍💻 Sobre mí
 - Desarrolladora de software enfocada en **Full Stack**, con interés en la **inteligencia artificial**.
-- Experiencia con **Java**, **C**, **JavaScript** y bases de datos con **MySQL**.
+- Experiencia con **Java**, **CSS**, **JavaScript** y bases de datos con **MySQL**.
 - Proyectos de **visión por computadora** con OpenCV para detección de objetos, y formación en **Machine Learning** con Python (Pandas, TensorFlow, Keras, Jupyter).
 - Busco oportunidades de prácticas y proyectos para seguir creciendo.
 - Interesada en inteligencia aritficial y en como aplicarla al desarrollo de software
 ### 🛠️ Tecnologías
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,c,js,python,mysql,opencv,tensorflow&theme=light" />
+  <img src="https://skillicons.dev/icons?i=java,css,js,python,mysql,opencv,tensorflow&theme=light" />
 </p>
 
 ### 📫 Contacto
