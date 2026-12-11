@@ -26,3 +26,4 @@
 
 ### 📫 Contacto
 [<img src="https://skillicons.dev/icons?i=linkedin" />](https://www.linkedin.com/in/joana-flores-patricio-597022452)
+[<img src="https://skillicons.dev/icons?i=gmail" />](mailto:joanaflrsp@mail.com)
