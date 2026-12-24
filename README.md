@@ -20,7 +20,7 @@ Built with: Java 17 · Servlets/JSP · MySQL 8 · Maven
 See my repositories →
 In progress: a webcam tool that recognizes letters of Mexican Sign Language, using Python, MediaPipe and PyTorch.
 👩‍💻 About Me
-<img src="foto-lentes.png" width="180" align="right" alt="Joana Flores Patricio">
+<img src="foto-lentes.jpeg" width="180" align="right" alt="Joana Flores Patricio">
 I'm a Computer Systems Engineering student who loves building software and exploring new technologies.
 💻 Focused on backend development with Java and MySQL
 🧠 Learning Machine Learning, Computer Vision and Data Science with Python
