@@ -23,12 +23,12 @@
 
 <h2 align="center">About Me</h2>
 <p align="center"><img src="foto-lentes.jpeg" width="180" alt="Joana Flores Patricio"></p>
-<p align="center">I'm a Computer Systems Engineering student who loves building software and exploring new technologies.</p>
+<p align="center">I'm a Computer Systems Engineering student and a self-taught learner. I don't just want to use AI, I want to understand it and build it.</p>
 <ul>
-<li>Focused on backend development with <strong>Java</strong> and <strong>MySQL</strong></li>
-<li>Learning Machine Learning, Computer Vision and Data Science with <strong>Python</strong></li>
-<li>Interested in using AI to solve real-world problems</li>
-<li>Always learning and sharing what I build</li>
+<li>Building backend systems with <strong>Java</strong> and <strong>MySQL</strong></li>
+<li>Learning Machine Learning and Data Science with <strong>Python</strong></li>
+<li>Most interested in <strong>computer vision</strong> and <strong>process automation</strong> that make everyday tasks easier for people</li>
+<li>Starting to share technology on <a href="https://tiktok.com/@joai.tech">TikTok</a> to encourage young people, especially women, to get into tech</li>
 </ul>
 
 <h2 align="center">Technologies &amp; Tools</h2>
